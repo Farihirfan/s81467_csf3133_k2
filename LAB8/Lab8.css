@@ -1,0 +1,64 @@
+:root {
+    --bs-primary: #800020;
+    --bs-primary-rgb: 128, 0, 32;
+    --ft-accent: #f3c677;
+    --ft-dark-burgundy: #3d000f;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.text-accent {
+    color: var(--ft-accent) !important;
+}
+
+.bg-accent {
+    background-color: var(--ft-accent) !important;
+}
+
+.btn-primary {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+.btn-primary:hover {
+    background-color: #5c0017;
+    border-color: #5c0017;
+}
+
+.btn-accent {
+    background-color: var(--ft-accent);
+    color: var(--ft-dark-burgundy);
+    border: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-accent:hover {
+    background-color: #e6b45c;
+    color: var(--ft-dark-burgundy);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(243, 198, 119, 0.35);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, var(--ft-dark-burgundy) 0%, #6b001b 100%);
+    min-height: 85vh;
+}
+
+.service-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(128, 0, 32, 0.12) !important;
+}
+
+.icon-box {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
