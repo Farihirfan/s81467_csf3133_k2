@@ -1,0 +1,136 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.sidenav {
+  height: 100%;
+  width: 160px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #1b4332;
+  padding-top: 20px;
+  z-index: 100;
+}
+
+.sidenav a {
+  padding: 12px 16px;
+  text-decoration: none;
+  font-size: 16px;
+  color: #d8f3dc;
+  display: block;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.sidenav a:hover {
+  background-color: #40916c;
+  color: #ffffff;
+}
+
+.main-content {
+  margin-left: 160px;
+}
+
+.section-box {
+  padding: 20px;
+}
+
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  padding: 15px 25px;
+  background-color: rgba(0, 0, 0, 0.55);
+  border-radius: 5px;
+  margin: 0;
+}
+
+.slide {
+  display: none;
+}
+
+.slide img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Progress Bar Styling */
+.progress-container {
+  background: #e0e0e0;
+  height: 25px;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  background: #4caf50;
+  height: 100%;
+  width: 0%;
+  color: white;
+  text-align: center;
+  line-height: 25px;
+  font-weight: bold;
+  transition: width 0.3s ease;
+}
+
+#status-msg {
+  color: #d00000;
+  font-weight: bold;
+}
+
+button {
+  padding: 10px 15px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Collapsible FAQ Styling */
+.collapsible {
+  background-color: #2d6a4f;
+  color: white;
+  cursor: pointer;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.collapsible:hover {
+  background-color: #40916c;
+}
+
+.content {
+  display: none;
+  padding: 10px 15px;
+  background: #f1f1f1;
+  border: 1px solid #ddd;
+}

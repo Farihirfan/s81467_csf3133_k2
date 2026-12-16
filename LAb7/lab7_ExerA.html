@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoKampus Volunteer Day</title>
+  <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+  <nav class="sidenav">
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#register">Register</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <div class="main-content">
+    
+    <section id="home" class="banner">
+      <img src="BannerEco.jpeg" alt="Students cleaning the beach">
+      <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </section>
+
+    <section id="gallery" class="section-box">
+      <h2>Event Highlights</h2>
+      <div class="slide"><img src="Picture 1.jpeg" alt="Beach clean-up"></div>
+      <div class="slide"><img src="Picture 2.jpeg" alt="Tree planting"></div>
+      <div class="slide"><img src="Picture 3.jpeg" alt="Recycling booth"></div>
+    </section>
+
+    <section id="register" class="section-box">
+      <h2>Volunteer Registration Progress</h2>
+      <div class="progress-container">
+        <div class="progress-bar" id="bar">0%</div>
+      </div>
+      <p id="status-msg"></p>
+      <button id="join" type="button">Join as Volunteer</button>
+      <button id="reset" type="button">Reset</button>
+    </section>
+
+    <section id="faq" class="section-box">
+      <h2>Frequently Asked Questions</h2>
+      
+      <button class="collapsible" type="button">Who can join?</button>
+      <div class="content"><p>All UMT students are welcome.</p></div>
+
+      <button class="collapsible" type="button">Do I need to bring my own equipment?</button>
+      <div class="content"><p>No, gloves, trash bags, and planting tools will be provided by the EcoKampus committee.</p></div>
+
+      <button class="collapsible" type="button">Will e-certificates and merit points be provided?</button>
+      <div class="content"><p>Yes, all registered participants will receive UMT MyStar merit points and a digital certificate.</p></div>
+    </section>
+
+  </div>
+
+  <script src="lab7_ExerA.js"></script>
+</body>
+</html>
+
+  <!-- 
+    Error 1 (Line 8): .banner had position: static instead of position: relative, breaking absolute positioning of .banner-text.
+    Error 2 (Line 12): background-color used rgb(0, 0, 0) instead of rgba(0, 0, 0, 0.5) for transparency.
+    Error 3 (Line 39): getElementsByClassName("slides") did not match the HTML class="slide".
+    Error 4 (Line 45): slides[slideIndex] caused out-of-bounds error; fixed to slides[slideIndex - 1].
+    Error 5 (Line 46): setTimeout(showSlides(), 3000) called the function immediately; fixed to setTimeout(showSlides, 3000).
+    Error 6 (Line 51): getElementById("Join") had wrong capitalization; HTML id is "join".
+    Error 7 (Line 52): Condition (progress <= 100) allowed progress to exceed 100%; fixed to (progress < 100).
+    Error 8 (Line 54): style.width = progress lacked "%" unit; fixed to progress + "%".
+    Error 9 (Line 58): querySelector("collapsible") missed the class dot; fixed to ".collapsible".
+    Error 10 (Line 61): Used assignment (=) instead of strict comparison (===) in if (panel.style.display === "block").
+  -->

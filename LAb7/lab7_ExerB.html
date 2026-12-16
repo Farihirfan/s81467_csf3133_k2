@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+  <!-- Fixed Side Navigation -->
+  <nav class="sidenav">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main Content Area -->
+  <div class="main">
+
+    <!-- 1. Banner with Transparent Image Text -->
+    <header class="banner">
+      <img src="BannerGym.jpeg" alt="Students working out at KampusFit">
+      <div class="banner-overlay">
+        <h1>KampusFit Club</h1>
+        <p>Stronger Campus, Healthier You.</p>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit is the official student fitness and wellness community at UMT. 
+        We organize weekly strength training, cardio bootcamps, and nutrition workshops 
+        for students of all fitness levels.
+      </p>
+    </section>
+
+    <!-- 3. Coach Section with Profile Card -->
+    <section id="coach" class="section">
+      <h2>Meet Our Head Coach</h2>
+      <div class="profile-card">
+        <img src="Profile.jpeg" alt="Coach Farih" class="profile-img">
+        <h3>Coach Farih Irfan</h3>
+        <p class="title">Certified Strength &amp; Conditioning Specialist</p>
+        <p>5+ years of experience coaching university athletes and beginners in functional fitness.</p>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://twitter.com" target="_blank">X / Twitter</a>
+          <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+        </div>
+        <button type="button" class="contact-btn" onclick="alert('Contact Coach Amirul at amirul@kampusfit.edu.my')">Contact</button>
+      </div>
+    </section>
+
+    <!-- 4 & 5. Join Section with Progress Bar and Form on Image -->
+    <section id="join" class="join-section">
+      <div class="form-wrapper">
+        <h2>Join KampusFit Today</h2>
+        
+        <!-- Dynamic Form Progress Bar -->
+        <div class="progress-container">
+          <div class="progress-bar" id="form-progress">0%</div>
+        </div>
+        <p id="ready-msg"></p>
+
+        <!-- Sign-up Form -->
+        <form id="signup-form">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" class="track-field" placeholder="Enter your name" required>
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" class="track-field" placeholder="Enter your email" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" class="track-field" placeholder="e.g. 012-3456789" required>
+
+          <label for="activity">Preferred Activity</label>
+          <select id="activity" name="activity" class="track-field" required>
+            <option value="">-- Select an activity --</option>
+            <option value="hiit">HIIT &amp; Cardio Bootcamp</option>
+            <option value="strength">Weight &amp; Strength Training</option>
+            <option value="yoga">Mobility &amp; Yoga</option>
+            <option value="running">Campus Running Club</option>
+          </select>
+
+          <button type="submit" class="submit-btn">Register Membership</button>
+        </form>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- External JavaScript -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>
